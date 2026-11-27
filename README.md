@@ -1,16 +1,79 @@
-# React + Vite
+# 🌸 Quiz Challenge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cute, interactive, and fun general knowledge quiz game built with **React** and **Vite**.
 
-Currently, two official plugins are available:
+Test your knowledge, challenge yourself, and see how many questions you can answer correctly! ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎮 Live Demo
 
-## React Compiler
+👉 **[Play Quiz Challenge](https://quiz-challenge-production.up.railway.app)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🌷 Three difficulty levels: Easy, Medium, and Hard
+- 🧠 5 general knowledge questions per level
+- ⏱️ 15-second timer for each question
+- 📊 Progress bar to track your quiz
+- 🎯 Instant feedback after each answer
+- 🏆 Score tracking and best score saved locally
+- ⭐ Star-based results
+- 📖 Answer review after completing the quiz
+- 🔊 Sound effects with an ON/OFF option
+- 💗 Cute pink and cream design
+- 📱 Responsive layout for different screen sizes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built With
+
+- React
+- Vite
+- JavaScript
+- CSS
+- HTML5
+- Web Audio API
+- Local Storage
+
+## 🚀 Run Locally
+
+To run this project on your computer:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/manal-dev2027/-quiz-challenge.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd -quiz-challenge
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 👩‍💻 Author
+
+**Manal Elmabtoul**
+
+GitHub: [@manal-dev2027](https://github.com/manal-dev2027)
+
+---
+
+Made with 💗 and React.
